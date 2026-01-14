@@ -1,0 +1,10 @@
+# PREVENT DIRECTORY BROWSIVING
+# If someone goes to localhost/student_system/ it won't show a list of files
+Options -Indexes
+
+# PROTECT SENSITIVE FILES
+# This blocks anyone from downloading your database connection file
+<Files "db_connection.php">
+    Order Allow,Deny
+    Deny from all
+</Files>
